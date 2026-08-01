@@ -1,0 +1,23 @@
+# Omnishield
+
+# Byte & OS ignores
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.*
+node_modules/
+dist/
+.vscode/
+.DS_Store
+
+# Terraform
+.terraform/
+
+# Logs
+logs/
+*.log
+
+# Editor
+.idea/
+*.sublime-workspace
